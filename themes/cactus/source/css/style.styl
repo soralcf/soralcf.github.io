@@ -28,10 +28,10 @@ global-reset()
   border-radius: 6px
 
 *::-webkit-scrollbar-thumb:hover
-  background-color: darken($color-scrollbar, 20%)
+  background-color: $color-scrollbar-hover
 
 *::-webkit-scrollbar-thumb:active
-  background-color: darken($color-scrollbar, 30%)
+  background-color: $color-scrollbar-active
 
 html
   margin: 0
@@ -194,7 +194,7 @@ code
       underline(10px, $color-link)
 
     a:hover
-      color: lighten($color-meta-code, 20%)
+      color: $color-meta-code-hover
 
     &:before, content: ""
       display: table

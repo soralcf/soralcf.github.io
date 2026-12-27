@@ -1,16 +1,113 @@
 // by @sergodeeva (https://github.com/sergodeeva)
-$color-background = #FFFFFF
-$color-footer-mobile-1 = darken($color-background, 2%)
-$color-footer-mobile-2 = darken($color-background, 10%)
-$color-background-code = darken($color-background, 2%)
-$color-border = #666
-$color-scrollbar = #AAA
-$color-meta = #666
-$color-meta-code = lighten($color-meta, 10%)
-$color-link = rgba(212, 128, 170, 1)
-$color-text = #383838
-$color-accent-3 = #8c8c8c
-$color-accent-2 = #383838
-$color-accent-1 = #2bbc8a
-$color-quote = #2bbc8a
+// CSS variables with automatic prefers-color-scheme: dark support
+:root
+  color-scheme: light dark
+  --color-background: #FFFFFF
+  --color-footer-mobile-1: #FAFAFA
+  --color-footer-mobile-2: #E6E6E6
+  --color-background-code: #F8F8F8
+  --color-border: #666666
+  --color-scrollbar: #AAAAAA
+  --color-scrollbar-hover: #888888
+  --color-scrollbar-active: #777777
+  --color-meta: #666666
+  --color-meta-hover: #858585
+  --color-meta-dim: #525252
+  --color-meta-code: #757575
+  --color-meta-code-hover: #949494
+  --color-link: rgba(212, 128, 170, 1)
+  --color-text: #383838
+  --color-accent-3: #8C8C8C
+  --color-accent-2: #383838
+  --color-accent-1: #2BBC8A
+  --color-quote: #2BBC8A
+
+@media (prefers-color-scheme: dark)
+  :root
+    --color-background: #1D1F21
+    --color-footer-mobile-1: #212326
+    --color-footer-mobile-2: #323539
+    --color-background-code: #232629
+    --color-border: #908D8D
+    --color-scrollbar: #777777
+    --color-scrollbar-hover: #999999
+    --color-scrollbar-active: #AAAAAA
+    --color-meta: #908D8D
+    --color-meta-hover: #B0ADAD
+    --color-meta-dim: #737070
+    --color-meta-code: #908D8D
+    --color-meta-code-hover: #B0ADAD
+    --color-link: rgba(212, 128, 170, 1)
+    --color-text: #C9CACC
+    --color-accent-3: #CCCCCC
+    --color-accent-2: #EEEEEE
+    --color-accent-1: #2BBC8A
+    --color-quote: #CCFFB6
+
+  .highlight
+    color: #C9CACC
+    background: var(--color-background-code)
+    .code
+      .comment,
+      .quote
+        color: #8B949E
+      .keyword,
+      .selector-tag,
+      .subst
+        color: #FF7B72
+      .number,
+      .literal,
+      .variable,
+      .template-variable,
+      .tag .attr
+        color: #79C0FF
+      .string,
+      .doctag
+        color: #A5D6FF
+      .title,
+      .section,
+      .selector-id
+        color: #D2A8FF
+      .type,
+      .class .title
+        color: #FFA657
+      .tag,
+      .name,
+      .attribute
+        color: #7EE787
+      .regexp,
+      .link
+        color: #A5D6FF
+      .symbol,
+      .bullet
+        color: #FFA657
+      .built_in,
+      .builtin-name
+        color: #79C0FF
+      .meta
+        color: #8B949E
+      .deletion
+        background: rgba(248, 81, 73, 0.2)
+      .addition
+        background: rgba(46, 160, 67, 0.2)
+
+$color-background = var(--color-background)
+$color-footer-mobile-1 = var(--color-footer-mobile-1)
+$color-footer-mobile-2 = var(--color-footer-mobile-2)
+$color-background-code = var(--color-background-code)
+$color-border = var(--color-border)
+$color-scrollbar = var(--color-scrollbar)
+$color-scrollbar-hover = var(--color-scrollbar-hover)
+$color-scrollbar-active = var(--color-scrollbar-active)
+$color-meta = var(--color-meta)
+$color-meta-hover = var(--color-meta-hover)
+$color-meta-dim = var(--color-meta-dim)
+$color-meta-code = var(--color-meta-code)
+$color-meta-code-hover = var(--color-meta-code-hover)
+$color-link = var(--color-link)
+$color-text = var(--color-text)
+$color-accent-3 = var(--color-accent-3)
+$color-accent-2 = var(--color-accent-2)
+$color-accent-1 = var(--color-accent-1)
+$color-quote = var(--color-quote)
 $highlight = hexo-config("highlight") || "atelier-cave-light"
