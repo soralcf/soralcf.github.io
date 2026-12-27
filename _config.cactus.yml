@@ -5,7 +5,7 @@
 # Link to a page that gives an overview of all your projects.
 # This can be an external link (e.g., to you GitHub profile) or to another
 # page within your website.
-projects_url: http://github.com/soralcf?tab=repositories
+projects_url: https://github.com/soralcf?tab=repositories
 
 # Set the page direction to RTL or LTR. default is LTR. (if you set it 'rtl', the 'vazir' font will be loaded.)
 direction: ltr
@@ -17,7 +17,7 @@ nav:
   home: /
   about: /about/
   articles: /archives/
-  projects: http://github.com/soralcf?tab=repositories
+  projects: https://github.com/soralcf?tab=repositories
 
 
 # Links to your social media accounts.
@@ -29,7 +29,7 @@ nav:
 social_links:
   -
     icon: github
-    link: http://github.com/soralcf
+    link: https://github.com/soralcf
   -
     icon: mail
     link: mailto:chufeng.z@foxmail.com
@@ -93,7 +93,7 @@ logo:
   enabled: true
   width: 155
   height: 155
-  url: soralcf.jpg
+  url: /soralcf.jpg
   gravatar: false
   grayout: false
 
@@ -108,13 +108,13 @@ logo:
 #   - gravatar: whether to create a favicon from your Gravatar
 favicon:
   desktop:
-    url: favicon.ico
+    url: /favicon.ico
     gravatar: false
   android:
-    url: favicon.ico
+    url: /favicon.ico
     gravatar: false
   apple:
-    url: favicon.ico
+    url: /favicon.ico
     gravatar: false
 
 # The color scheme that should be used to highlight codeblocks.
@@ -151,7 +151,7 @@ open_graph:
 
 # Enable MathJax support for Latex
 mathjax:
-  enabled: true
+  enabled: false
 
 # Fill in your Disqus Comments Shortname to enable Disqus comments.
 disqus:
@@ -168,7 +168,7 @@ utterances:
 
 # Fill in your Google Analytics tracking ID to enable Google Analytics.
 google_analytics:
-  enabled: true
+  enabled: false
   id: G-CZ9N7MDJ5H
 
 # Fill in your Baidu Analytics tracking ID to enable Baidu Analytics.
